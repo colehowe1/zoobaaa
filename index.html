@@ -1,18 +1,100 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zoobaaa: Support</title><style>:root{color-scheme:light dark}body{margin:0;font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f4f8f5;color:#16241b}main{max-width:40rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}h1{font-size:2rem;line-height:1.2;margin:.5rem 0}h2{font-size:1.15rem;margin:2rem 0 .25rem}img{width:96px;height:96px;border-radius:22px}a{color:#0f7a55}.muted{color:#5b6b61;font-size:.9rem}@media(prefers-color-scheme:dark){body{background:#0d1a10;color:#e6efe8}a{color:#6ee7b7}.muted{color:#9fb3a6}}</style></head><body><main>
-<img src="icon.png" alt="Zoobaaa icon">
-<h1>Zoobaaa</h1>
-<p>A cozy zoo you keep yourself, on iPhone. Feed the animals, build habitats, and watch the visitors come.</p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zoobaaa: a cozy zoo you keep yourself</title>
+<meta name="description" content="Walk your own zoo, feed the animals, build new habitats and watch the visitors come. Play, get help, or read how your data is kept.">
+<meta name="theme-color" content="#0d1a10">
+<meta property="og:title" content="Zoobaaa">
+<meta property="og:description" content="A cozy zoo you keep yourself.">
+<meta property="og:image" content="https://zoobaaa.com/img/zoo.jpg">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="icon.png" alt="">Zoobaaa</a>
+<nav aria-label="Main"><a href="#play">Play</a><a href="#how">How to play</a><a href="#help">Help</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+
+<div class="hero"><div class="wrap">
+<h1>A cozy zoo you keep yourself.</h1>
+<p class="lead">Carry the hay, fill the troughs, sweep the paths. Happy animals bring visitors, and visitors pay for the next habitat. It carries on by the clock while you are away.</p>
+<div class="row"><a class="btn" href="play/">Open my zoo</a><a class="btn quiet" href="#play">I'm new here</a></div>
+<figure><img class="shot" src="img/zoo.jpg" width="1280" height="800" alt="The zoo from above: a petting farm, a savanna with an elephant, a jungle, an arctic pool and a desert, round a plaza with a fountain."></figure>
+</div></div>
+
+<section id="play"><div class="wrap">
+<h2>Play</h2>
+<div class="two">
+<div class="card">
+<span class="tag">Coming to the App Store</span>
+<h3>On an iPhone</h3>
+<p>This is where every zoo starts. The app is being tested now and is not in the App Store yet.</p>
+<p>A zoo you play alone stays on your phone. It works with no internet and no account.</p>
+</div>
+<div class="card">
+<span class="tag">For zoos that are online</span>
+<h3>On a computer</h3>
+<ol>
+<li>On your iPhone, open the ☰ menu, then Settings, and choose <b>Play with friends</b>. That puts your zoo online.</li>
+<li>In the same place, add Apple or a username, or tap <b>Code for my other device</b>.</li>
+<li>Open your zoo here and sign in the same way.</li>
+</ol>
+<p><a class="btn" href="play/">Open my zoo</a></p>
+</div>
+</div>
+</div></section>
+
+<section id="how"><div class="wrap">
 <h2>How to play</h2>
-<p>Walk with the stick on the left. Drag anywhere else to look around. The DO button does whatever the line at the bottom of the screen names; hold it for more choices. The To do list (top left) shows what the animals need, and Go sends your keeper to do it.</p>
-<h2>Common questions</h2>
-<p><b>Where is my zoo saved?</b> A zoo you play alone is on your phone only, and deleting the app deletes it. Once you choose <b>Play with friends</b> in Settings, it is kept online instead.</p>
-<p><b>Can other people see my zoo?</b> Only if you want them to. Every zoo starts private. In Settings, choose <b>Public</b> and anyone can find it by name and walk around it. They cannot change anything, and they do not see the names you gave your animals.</p>
-<p><b>How do I visit other zoos?</b> Open the menu, then <b>Other zoos</b>.</p>
-<p><b>I saw a zoo that is not OK.</b> In <b>Other zoos</b>, tap the flag next to it to report it or hide it. If you are already inside, the same choices are in Settings.</p>
-<p><b>Does it need the internet?</b> A zoo on your phone does not. A zoo that is online does.</p>
-<p><b>Can I play on my computer?</b> Yes, a zoo that is online. In the iPhone app, open Settings, sign in with Apple, then open <a href="play/">zoobaaa.com/play</a> on the computer and sign in with the same Apple ID.</p>
-<p><b>Does the zoo run while I am away?</b> Yes. It carries on by the clock, and your animals are looked after overnight.</p>
+<div class="pics">
+<figure><img class="shot" src="img/savanna.jpg" width="1280" height="800" loading="lazy" alt="A giraffe by the water in the savanna, with two zebras behind it."><figcaption><b>Look after them.</b> The To do list shows what the animals need, and Go walks you there.</figcaption></figure>
+<figure><img class="shot" src="img/mailbox.jpg" width="1280" height="800" loading="lazy" alt="The keeper's house, with a red mailbox by the road and its yellow flag up."><figcaption><b>Go home at night.</b> When the yellow flag is up, there is mail: from visitors, friends, or the man next door.</figcaption></figure>
+</div>
+<table class="keys">
+<thead><tr><th scope="col">To</th><th scope="col">On a phone</th><th scope="col">On a computer</th></tr></thead>
+<tbody>
+<tr><th scope="row">Walk</th><td>The stick, on the left</td><td><kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd></td></tr>
+<tr><th scope="row">Look around</th><td>Drag anywhere else</td><td>The mouse, or the arrow keys</td></tr>
+<tr><th scope="row">Do what the line at the bottom says</th><td>The DO button</td><td><kbd>E</kbd></td></tr>
+<tr><th scope="row">Everything else</th><td colspan="2">The ☰ menu, top right</td></tr>
+</tbody>
+</table>
+</div></section>
+
+<section id="help"><div class="wrap faq">
 <h2>Help</h2>
-<p>Something broken, or an idea? <a href="https://github.com/colehowe1/zoobaaa/issues/new">Send us a message</a> and we will get back to you.</p>
-<p><a href="privacy.html">Privacy Policy</a></p>
-</main></body></html>
+
+<h3>Your zoo</h3>
+<details><summary>Where is my zoo saved?</summary><p>A zoo you play alone is on your phone only, and deleting the app deletes it. Once you choose <b>Play with friends</b> in Settings, it is kept online instead.</p></details>
+<details><summary>Does it need the internet?</summary><p>A zoo on your phone does not. A zoo that is online does.</p></details>
+<details><summary>Does the zoo run while I am away?</summary><p>Yes. It carries on by the clock, and your animals are looked after overnight.</p></details>
+<details><summary>Where is my mailbox?</summary><p>By the road in front of your house, up the hill from the zoo. Its yellow flag goes up when something new has come. Friends who keep the zoo with you can leave you letters there.</p></details>
+
+<h3>Signing in</h3>
+<details><summary>How do I open my zoo on another device?</summary><p>On the device you already play on, open ☰, then Settings. Add Apple or a username and password, or tap <b>Code for my other device</b>. On a new phone, tap <b>I already have a zoo</b>. On a computer, go to <a href="play/">zoobaaa.com/play</a>.</p></details>
+<details><summary>I forgot my password.</summary><p>We have no e-mail address for you, so we cannot send you a new one. On any device that is still signed in, open Settings and choose <b>Change username or password</b>. If you added Apple, sign in with that and do the same. A device that came in with a code has to wait a day before it can.</p></details>
+<details><summary>Somebody else is in my account.</summary><p>In Settings, choose <b>Sign out my other devices</b>, then change your password. If you gave somebody a code for your other device, that is how they got in: never give one to anybody. To play with a friend, give them your zoo's invite code instead.</p></details>
+<details><summary>How do I delete my account?</summary><p>In the game: ☰, Settings, <b>Delete online account</b>. It happens at once, and it takes the zoos you own online with it.</p></details>
+
+<h3>Other people</h3>
+<details><summary>How do I play with a friend?</summary><p>In Settings, choose <b>Play with friends</b> and give them the invite code. They type it under ☰, <b>Other zoos</b>. You keep the same animals and the same money together.</p></details>
+<details><summary>Can other people see my zoo?</summary><p>Only if you want them to. Every zoo starts private. In Settings, choose <b>Public</b> and anyone can find it by name and walk around it. They cannot change anything, and they do not see the names you gave your animals.</p></details>
+<details><summary>How do I visit other zoos?</summary><p>Open ☰, then <b>Other zoos</b>.</p></details>
+<details><summary>I saw a zoo that is not OK.</summary><p>In <b>Other zoos</b>, tap the flag next to it to report it or hide it. If you are already inside, the same choices are in Settings.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="card">
+<h2>Contact</h2>
+<p>Something broken, or an idea? Write to us and we will get back to you. The form is on GitHub, so you need a free GitHub account to send it, and what you write there can be read by anyone. Please leave out passwords, codes and anything private.</p>
+<p><a class="btn" href="https://github.com/colehowe1/zoobaaa/issues/new">Send a message</a></p>
+</div>
+</div></section>
+</main>
+<footer><div class="wrap small"><a href="play/">Open my zoo</a><a href="#help">Help</a><a href="privacy.html">Privacy policy</a><span class="soft">Made by Cole Howe</span></div></footer>
+</body>
+</html>
